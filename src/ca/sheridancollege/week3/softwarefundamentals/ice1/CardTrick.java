@@ -26,6 +26,10 @@ public class CardTrick {
             c.setSuit(Card.SUITS[(int)(Math.random() * 4)]);
             magicHand[i] = c;
         }
+
+        Card luckyCard = new Card();
+        luckyCard.setValue(7);
+        luckyCard.setSuit("Hearts");
         
         //insert code to ask the user for Card value and suit, create their card
         // and search magicHand here
@@ -45,3 +49,4 @@ public class CardTrick {
     }
     
 }
+
